@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow"><!-- draft for internal review: remove when the workshop is accepted and the site goes public -->
+<title>HCAI4U 2027: legal notice and privacy</title>
+<meta name="description" content="Legal notice (Impressum) and privacy information for the HCAI4U 2027 workshop website.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HCAI4U 2027: a UMAP workshop on user modeling in shared settings">
+<meta property="og:description" content="Modeling everyone a listening system hears, not only its user. ACM UMAP 2027, Chicago, June 9.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#eef0f3">
+<!-- <link rel="canonical" href="https://[the workshop's domain]/"> : add once the site has its address -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<!-- fonts are self-hosted (no request to Google, so no visitor IP leaves this site) -->
+<link rel="preload" href="assets/fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #eef0f3; --p-surface: #e2e5ea; --p-ink: #0b0c0e; --p-muted: #5d6470;
+  --p-accent: #1f2de6; --p-accent-ink: #ffffff; --p-action: #1f2de6; --p-action-ink: #ffffff;
+  --p-inv-bg: #0b0c0e; --p-inv-surface: #17181a; --p-inv-ink: #eef0f3; --p-inv-muted: #8e8f92;
+  --p-inv-accent: #eef0f3; --p-inv-accent-ink: #0b0c0e; --p-inv-action: #eef0f3; --p-inv-action-ink: #0b0c0e;
+  --font-display: "Literata", Georgia, serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.026em;
+}
+</style>
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<style>
+  /* page CSS: one --p-h for the one diagram panel */
+  #example .panel { --p-h: 460px; --ground-bg: var(--p-surface); }
+  @media (max-width: 639px) { #example .panel { --p-h: 340px; } }
+  /* page CSS: the about text, the roles table and the topic grid */
+  .about-text > p:not(.t-lead) { max-width: 64ch; }
+  .matrix { width: 100%; border-collapse: collapse; }
+  .matrix th, .matrix td { text-align: left; vertical-align: top; padding: var(--s-4) var(--s-5) var(--s-4) 0; border-bottom: 1px solid var(--line); }
+  .matrix thead th { font-weight: 500; font-size: var(--t-small); color: var(--muted); }
+  .matrix tbody th { font-weight: 500; width: 22%; }
+  .matrix td strong { display: block; font-weight: 500; margin-bottom: var(--s-1); }
+  .matrix .is-covered { color: var(--muted); }
+  .matrix .is-focus { background: var(--surface); padding-left: var(--s-4); box-shadow: inset 3px 0 0 var(--accent); }
+  .topics { row-gap: var(--s-8); }
+  @media (max-width: 767px) {
+    .matrix thead { display: none; }
+    .matrix tr { display: block; border-bottom: 1px solid var(--line); padding-block: var(--s-3); }
+    .matrix th, .matrix td { display: block; width: auto !important; border: 0; padding: var(--s-2) 0; }
+    .matrix td[data-col]::before { content: attr(data-col); display: block; font-size: var(--t-small); color: var(--muted); }
+    .matrix .is-focus { padding: var(--s-3); }
+    .topics { row-gap: var(--s-6); }
+  }
+  /* page CSS: the split bar's centred name leaves too little room for four words under 1280; the name moves to the left line there */
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    .nav--split .nav__bar { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: var(--s-7); }
+    .nav--split .nav__logo { grid-column: 1; font-size: 20px; }
+    .nav--split .nav__links { grid-column: 2; }
+    .nav--split .nav__links > .nav__item:nth-child(1 of .nav__item) > .nav__link { padding-left: revert-layer; }
+  }
+  /* page CSS: the tablet held upright (640 to 1023): two screens where the split stacks, columns kept where it fits one */
+  @media (min-width: 640px) and (max-width: 799px) {
+    #program, #handson { --h: 2; }
+    #example .panel { --p-h: 300px; }
+    #keynote .frame { --ratio: 50% !important; }
+  }
+  @media (min-width: 800px) and (max-width: 1023px) {
+    #example .panel { --p-h: 400px; }
+    #program .frame { --ratio: 56.25% !important; }
+    #handson .frame { --ratio: 45% !important; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #call .grid > .span-6 { grid-column: span 6; }
+    #topics .topics > .span-4 { grid-column: span 4; }
+    #topics .topics > .span-8 { grid-column: 1 / -1; }
+  }
+  /* page CSS: the credits and legal pages, one readable text column inside the site's wrap */
+  .page-text { max-width: 72ch; }
+  .page-text > * + * { margin-top: var(--s-4); }
+  .page-text h1 { font-size: var(--t-h2); margin-top: var(--s-5); }
+  .page-text h2 { font-size: var(--t-h3); margin-top: var(--s-7); }
+  .page-text ul { padding-left: 1.2em; }
+  .page-text li + li { margin-top: var(--s-2); }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
+</head>
+<body>
+<!-- type: service (site-kind other): a research workshop at a conference; the one action is reading the call for papers
+     deal (kept from the first build, so the site's look stays): hero photo (box on the calm right), palette cool-grey-cobalt
+           (a cool off-white ground and one cobalt accent, the plain look of a research venue's printed programme), type literata
+           (Literata / Figtree), nav-split, close-photo, footer-columns, rhythm dark-band (#program), buttons arrow, mark ring
+     moments: photo-chapters (#settings, four chapters: four screens live)
+     voice: plain academic call for papers; "we" for the organizers; the proposal's own nouns (primary user, co-present
+            non-user, mentioned bystander, claim), the same word every time
+     sections: hero, about, settings (photo-chapters), roles, example (still lanes diagram), topics, program (dark band),
+               keynote, call, handson, organizers (with #committee), past (the 2023 edition), footer
+     nav: the 2023 site's key pages as anchors: the logo is Home, the button the call for papers, then Program, Keynote, Organizers, Committee, Past edition -->
+
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>HCAI4U 2027</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="index.html#program">Program</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#keynote">Keynote</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#organizers">Organizers</a></div>
+      <!-- <div class="nav__item"><a class="nav__link" href="index.html#committee">Committee</a></div> -->
+      <div class="nav__item"><a class="nav__link" href="index.html#past">Past edition</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="index.html#call">Read the call for papers</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="section credits-list" id="legal" aria-labelledby="legal-h">
+    <div class="wrap page-text">
+      <p><a class="link" href="index.html">HCAI4U 2027</a></p>
+      <h1 id="legal-h">Legal notice and privacy</h1>
+    
+      <h2>Legal notice (Impressum)</h2>
+      <p>Information according to &sect;&nbsp;5 DDG and responsible for the content according to &sect;&nbsp;18(2) MStV:</p>
+      <p>Gaetano Dibenedetto<br>Otto-von-Guericke-Universit&auml;t Magdeburg<br>Universit&auml;tsplatz 2<br>39106 Magdeburg<br>Germany<br>Email: <a href="mailto:gaetano.dibenedetto@ovgu.de">gaetano.dibenedetto@ovgu.de</a></p>
+      <p>This is the website of a scientific workshop held at ACM UMAP 2027. It is not an official publication of Otto von Guericke University Magdeburg or of ACM. We are not responsible for the content of external sites linked from these pages.</p>
+    
+      <h2>Privacy</h2>
+      <p><strong>Controller.</strong> Gaetano Dibenedetto, at the address above.</p>
+      <p><strong>No cookies, no tracking.</strong> This site sets no cookies, stores nothing in your browser, and uses no analytics, advertising or social media plugins. Fonts and images are served from this site itself, so visiting it sends no data to Google or other third parties.</p>
+      <p><strong>Hosting.</strong> The site is hosted on GitHub Pages by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit, GitHub receives your IP address and technical request data and logs them for security purposes. The legal basis is our legitimate interest in providing a secure website (Art.&nbsp;6(1)(f) GDPR). Data may be transferred to the USA; GitHub participates in the EU&ndash;U.S. Data Privacy Framework. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+      <p><strong>Email.</strong> If you email us, we use your address and message only to answer you, and delete them when they are no longer needed for that purpose (Art.&nbsp;6(1)(f) GDPR).</p>
+      <p><strong>Your rights.</strong> You have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability (Art.&nbsp;15&ndash;21 GDPR). To exercise them, email us. You may also lodge a complaint with a supervisory authority, for example the Landesbeauftragter f&uuml;r den Datenschutz Sachsen-Anhalt.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Send your paper by April 2, 2027</h2><p class="t-lead">The workshop meets in person in Chicago on June 9, 2027.</p></div>
+        <a class="btn btn--primary" href="index.html#call">Read the call for papers<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="assets/img/photo-f62209936.jpg" srcset="assets/img/photo-f62209936-500.jpg 500w, assets/img/photo-f62209936-960.jpg 960w, assets/img/photo-f62209936.jpg 1280w" sizes="(max-width: 639px) 100vw, 89vw" width="1280" height="853" alt="Two people at a small table, one turning the pages of a printed document" loading="lazy" decoding="async" data-source="stand-in" data-subject="papers at a table"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>HCAI4U 2027</a>
+          <p class="footer__lede">User perspectives in human-centred AI</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Workshop</h3><ul><li><a href="index.html#about">About</a></li><li><a href="index.html#settings">Settings</a></li><li><a href="index.html#roles">Roles</a></li><li><a href="index.html#topics">Topics</a></li><li><a href="index.html#past">Past edition</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Take part</h3><ul><li><a href="index.html#call">Call for papers</a></li><li><a href="index.html#program">Program</a></li><li><a href="index.html#keynote">Keynote</a></li><li><a href="index.html#handson">Hands-on</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>People</h3><ul><li><a href="index.html#organizers">Organizers</a></li><!-- <li><a href="index.html#committee">Committee</a></li> --><li><a href="https://um.org/umap2027/">ACM UMAP 2027</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:gaetano.dibenedetto@ovgu.de">Email the organizers</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 HCAI4U</span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+        <a class="credits" href="legal.html">Legal notice and privacy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="index.html#call">Read the call for papers</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
+</body>
+</html>

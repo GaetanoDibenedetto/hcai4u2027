@@ -1,0 +1,24 @@
+# local tooling: screenshots, Chrome profiles, taste-skill history
+shots/
+.taste-skill/
+.DS_Store
+
+# taste-skill kit parts this page does not load (re-copy from the skill if a later version needs them)
+assets/photos/
+assets/objects/
+assets/scenes/
+assets/effects/
+assets/components/
+assets/layout/img/
+assets/icons/demo/
+assets/moments/_demo/
+assets/**/demo.html
+assets/**/lab.html
+assets/**/_hover-test.html
+assets/**/*.mjs
+
+# local screenshot tool (tools/shot.mjs), not part of the site
+tools/
+
+# design-toolkit demo and lab pages: kept locally, not published (some load Google Fonts)
+assets/**/*.html
