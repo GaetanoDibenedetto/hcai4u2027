@@ -170,6 +170,7 @@ Ernesto William De Luca, Erasmo Purificato and Ludovico Boratto co-organized HCA
 - **Erasmo Purificato.** European Commission, Joint Research Centre, Ispra. <br />Co-organizer of HCAI4U 2023.
 - **Ludovico Boratto.** University of Cagliari. <br />Co-organizer of HCAI4U 2023. <br />Program Co-Chair of UMAP 2027.
 - **Het Darshan Mehta.** Otto von Guericke University Magdeburg and Georg Eckert Institute.
+- **Alessandro Petruzzelli.** University of Bari Aldo Moro.
 - **Gaetano Dibenedetto.** Otto von Guericke University Magdeburg. Main contact: gaetano.dibenedetto@ovgu.de
 
 ---
